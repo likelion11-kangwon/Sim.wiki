@@ -27,6 +27,7 @@
 - develop : 작성한 FE, BE 코드 merge 후 배포 전 개발 브랜치
 - bug/bugName : main 브랜치에서 급한 버그 발생시, 버그 해결을 위해 main에서 분기하는 브랜치. Merge 이후 remote에서 삭제.
 
-![git workflow branch](https://github.com/likelion11-kangwon/MaeumgaGYM/assets/98443541/eb71c611-b886-49b3-b5c0-be26530985ed)
+![workflow](https://github.com/likelion11-kangwon/MaeumgaGYM/assets/98443541/1eed7807-171b-474f-8a8d-17264c86d75f)
+
 
 
