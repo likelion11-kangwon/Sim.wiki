@@ -24,6 +24,7 @@
 - main : FE, BE 코드를 합친 최종 버전, 현재 배포 가능한 서비스
 - FE/main : FE 코드를 합친 FE 제작 브랜치
 - BE/main : BE 코드를 합친 BE 제작 브랜치
+- develop : 작성한 FE, BE 코드 merge 후 배포 전 개발 브랜치
 - bug/bugName : main 브랜치에서 급한 버그 발생시, 버그 해결을 위해 main에서 분기하는 브랜치. Merge 이후 remote에서 삭제.
 
 ![git workflow branch](https://github.com/likelion11-kangwon/MaeumgaGYM/assets/98443541/eb71c611-b886-49b3-b5c0-be26530985ed)
