@@ -20,7 +20,7 @@
 
 
 ### Branch 운영
-- main : FE, BE 코드를 합친 최종 버전, 현재 서비스 가능한 코드
+- main : FE, BE 코드를 합친 최종 버전, 현재 배포 가능한 서비스
 - FE/main : FE 코드를 합친 FE 제작 브랜치
 - BE/main : BE 코드를 합친 BE 제작 브랜치
 - bug/bugName : main 브랜치에서 급한 버그 발생시, 버그 해결을 위해 main에서 분기하는 브랜치. Merge 이후 remote에서 삭제.
